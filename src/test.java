@@ -23,7 +23,7 @@ public class test {
         
         test Salut = new test(x, y);
         int res = Salut.produit();
-        System.out.println("Le produit des 2 parametres est : "+res);
+        System.out.println("Le produit des 2 parametres est : "+res+"\n");
     }
 }
 
